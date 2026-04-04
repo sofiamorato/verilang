@@ -52,7 +52,8 @@ syntax ExpressionDef =
 
 syntax LogExpr =
     quantified: "(" Quantifier q ")"
-  | binary    : "(" LogExpr left BinOp op LogExpr right ")";
+  | binary    : "(" LogExpr left BinOp op LogExpr right ")"
+  | atom      : Name n;
 
 syntax BinOp =
     andOp : "and"

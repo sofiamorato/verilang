@@ -23,7 +23,8 @@ data VarDecl =
 
 data LogExpr =
     quantified(Quantifier q)
-  | binary    (LogExpr left, BinOp op, LogExpr right);
+  | binary    (LogExpr left, BinOp op, LogExpr right)
+  | atom      (str name);
 
 data BinOp =
     andOp()
